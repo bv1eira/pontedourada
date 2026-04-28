@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cliente</title>
+</head>
+
+<body>
+
+     <link rel="stylesheet" href="../css/styleCliente.css">
+    <script src="js/scriptCliente.js" defer></script>
+
+
+    <body>
+
+        <div class="topo">
+
+            <a href="../adm/paginaPrincipal.html">Voltar</a>
+
+        </div>
+
+        <div class="container">
+
+            <div class="principal">
+
+                <div class="wave"></div>
+                <div class="wave"></div>
+                <div class="wave"></div>
+
+                <img src="../logotipos/PonteDourada.svg" alt="imagem">
+                <h2>Clientes</h2>
+                <p>Cadastre-se Aqui...</p>
+
+                <form class="formulario">
+
+
+
+                    <div class="grade1">
+
+                        <label>Nome:</label>
+
+                        <input type="text" id="nome" name="login" placeholder="Digite o seu Nome">
+
+                        <label>Sobrenome::</label>
+
+                        <input type="text" id="sobrenome" name="sobrenome" placeholder="Digite seu sobrenome">
+
+                        <label>Sexo:</label>
+
+                        <select class="select" id="sexo">
+
+                            <option value="e">Escolha</option>
+                            <option value="M">Masculino</option>
+                            <option value="F">Feminino</option>
+                        </select>
+
+                        <label>Endereço:</label>
+
+                        <input type="text" id="endereco" name="endereco" placeholder="Digite seu Endereço">
+
+                    </div>
+
+
+                    <div class="grade2">
+
+
+                        <label>CPF:</label>
+
+                        <input type="text" name="cpf" id="cpf" placeholder="000.000.000-00">
+                        <script src="https://unpkg.com/imask"></script>
+
+                        <label>Telefone:</label>
+
+                        <input type="text" id="telefone" name="telefone" placeholder="Digite seu Telefone">
+
+                        <label>Data de Nascimento:</label>
+
+                        <input type="date" id="data" name="data" placeholder="Data de Nascimento">
+
+                        <input type="button" value="Cadastrar" id="cadastro" onclick="cadastrar()">
+                    </div>
+
+
+                </form>
+
+            </div>
+        </div>
+
+
+    </body>
+
+</html>
+
+</body>
+
+</html>

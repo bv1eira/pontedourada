@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cliente</title>
+</head>
+
+<body>
+
+   <link rel="stylesheet" href="../css/styleAgendamento.css">
+    
+    <body>
+
+        <div class="topo">
+
+            <a href="../adm/paginaPrincipal.html">Voltar</a>
+
+        </div>
+
+        <div class="container">
+
+            <div class="principal">
+
+                <div class="wave"></div>
+                <div class="wave"></div>
+                <div class="wave"></div>
+
+                <img src="../logotipos/PonteDourada.svg" alt="imagem">
+                <h2>Agendamentos</h2>
+                <p>Faça seu agendamento aqui...</p>
+
+                <form class="formulario">
+
+
+
+                    <div class="grade1">
+
+                        <label>Cliente:</label>
+
+                        <input type="text" id="cliente" name="cliente" placeholder="Digite o Cliente">
+
+                        <label>Profissional:</label>
+
+                        <input type="text" id="profissional" name="profissional" placeholder="Digite o Profissonal">
+
+                        <label>Serviço:</label>
+
+                        <input type="text" id="" name="servico" placeholder="Digite o Serviço">
+
+                    </div>
+
+
+                    <div class="grade2">
+
+                        <label>Status:</label>
+
+                        <input type="text" id="status" name="status" placeholder="Digite aqui o Status">
+
+                        <label>Data Agendada:</label>
+
+                        <input type="date" id="data" name="data" placeholder="Data Agendada">
+
+                        <label>Observações:</label>
+
+                        <input type="text" name="obs" id="obs" placeholder="Digite aqui suas Observações">
+                        
+
+                        <input type="button" value="Agendar" id="cadastro" onclick="agendar()">
+                    </div>
+
+
+                </form>
+
+            </div>
+        </div>
+
+        <script>
+
+            function agendar() {
+                alert("Cliente agendado com sucesso!!!")
+
+                window.location.href = "../adm/paginaPrincipal.html";
+            }
+        </script>
+
+        
+
+    </body>
+
+</html>
+
+</body>
+
+</html>

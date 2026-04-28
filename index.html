@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login de Usuário</title>
+</head>
+
+<link rel="stylesheet" href="src/css/stylelogin.css">
+
+<body>
+
+    <div class="container">
+
+        <div class="principal">
+
+            <div class="wave"></div>
+            <div class="wave"></div>
+            <div class="wave"></div>
+
+
+            <img src="src/logotipos/PonteDourada.svg" alt="imagem">
+            <h2>Efetuar Login</h2>
+            <p>Faça seu login aqui...</p>
+            <form onsubmit="event.preventDefault(); navegar();">
+
+                <label>Usuário:</label>
+
+                <input type="text" id="login" name="login" placeholder="Nome de Usuário" required>
+
+                <label>Senha:</label>
+
+                <input type="password" id="senha" name="senha" placeholder="Digite sua Senha" required>
+
+                <input type="submit" value="LOGAR">
+
+            </form>
+        </div>
+    </div>
+
+    <script>
+
+        function navegar() {
+
+            let login = document.getElementById('login').value;
+            let senha = document.getElementById('senha').value;
+
+            if (login == 'admin' && senha == 'opec2026') {
+                localStorage.setItem('perfil', '1');
+                localStorage.setItem('usuario','GESTOR');
+                alert('Login efetuado com sucesso!')
+                window.location.href = 'src/adm/paginaPrincipal.html';
+
+
+
+            } else if (login == 'operacional' && senha == 'opec2026') {
+                localStorage.setItem('perfil', '2');
+                localStorage.setItem('usuario','OPERACIONAL');
+
+                alert('Login efetuado com sucesso!')
+                window.location.href = 'src/adm/paginaPrincipal.html';
+
+            } else {
+                alert('E-mail ou Usuários inválidos');
+            }
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>

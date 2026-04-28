@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GEC - Gerenciamento e Controle</title>
+</head>
+
+<link rel="stylesheet" href="../css/stylePrincipal.css">
+
+<script src="../js/session.js"></script>
+
+<body>
+    <header class="topo">
+
+        <div class="container">
+
+            <div class="nav">
+                <h3>Tela Principal - GEC(Gerenciamento e Controle)</h3>
+                <button onclick="sair()">❌</button>
+            </div>
+
+            <div class="banner">
+                <img src="../logotipos/2.png" alt="imagem">
+                <h1></h1>
+                <p></p>
+            </div>
+        </div>
+        <!-- <nav class="menu">
+            <div class="container">
+                <ul>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="agendamento.html">Agendamentos</a></li>
+                    <li><a href="fornecedor.html">Fornecedores</a></li>
+                    <li><a href="profissionais.html">Profissionais</a></li>
+                    <li><a href="clientes.html">Clientes</a></li>
+                </ul>
+            </div>
+        </nav> -->
+    </header>
+
+    <main class="conteudo">
+
+        <div class="container">
+
+            <section class="destaque">
+
+                <h2>Bem-vindo a Ponte Dourada - <span id="user"></span> / ATENDIMENTO</h2>
+
+                <div class="grid">
+                    <a href="../adm/produtos.html" class="item" data-perfil="1">
+                        <div class="card">
+                            <div class="icon">🛍️</div>
+                            <label>Produtos</label>
+                        </div>
+                    </a>
+
+
+                    <a href="../adm/servicos.html" class="item" data-perfil="1,2">
+                        <div class="card">
+                            <div class="icon">🧰</div>
+                            <label>Serviços</label>
+
+                        </div>
+                    </a>
+
+                    <a href="../adm/agendamento.html" class="item" data-perfil="1,2">
+                        <div class="card">
+                            <div class="icon">📆</div>
+                            <label>Agendamentos</label>
+
+                        </div>
+                    </a>
+
+                    <a href="../adm/fornecedor.html" class="item" data-perfil="1">
+                        <div class="card">
+
+                            <div class="icon">📦</div>
+                            <label>Fornecedores</label>
+
+                        </div>
+                    </a>
+
+                    <a href="../adm/profissionais.html" class="item" data-perfil="1">
+                        <div class="card">
+
+                            <div class="icon">👨🏻‍💼</div>
+                            <label>Profissionais</label>
+
+                        </div>
+                    </a>
+
+                    <a href="../adm/clientes.html" class="item" data-perfil="1,2">
+                        <div class="card">
+
+                            <div class="icon">🙋🏻‍♂️</div>
+                            <label>Clientes</label>
+
+                        </div>
+                    </a>
+
+                </div>
+
+
+            </section>
+        </div>
+    </main>
+    <script>
+
+        function sair() {
+
+            localStorage.clear();
+            window.location.href = '../../index.html';
+
+        }
+    </script>
+
+</body>
+
+</html>
